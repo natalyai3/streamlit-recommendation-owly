@@ -43,7 +43,6 @@ To run this project on your machine, follow these steps:
    streamlit run app.py
 
 ## Repository Structure
-    ```text
     streamlit-recommendation-owly/
     ├── app.py                  # Main Streamlit application (UI and logic)
     ├── requirements.txt        # Python dependencies
